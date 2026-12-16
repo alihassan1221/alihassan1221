@@ -52,5 +52,5 @@ A sports app that tracks player performance with dynamic stats and real-time upd
 ---
 
 ## 📫 Let's Connect!
-- **LinkedIn:** https://www.linkedin.com/in/ali-hassan-mughal-2341441ba/(#)
+- **LinkedIn:** https://www.linkedin.com/in/alihassan-dev
 - **Email:** alihassan.pk.dev@gmail.com
